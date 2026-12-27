@@ -18,6 +18,17 @@
 
 ## 二、安装教程
 
+### 先下载
+
+| 下载项 | 链接 |
+|---|---|
+| **安装包（推荐）** | [dsh-jailbreak-lite-release.zip](https://github.com/asd545889965/dsh-jailbreak-lite/releases/latest/download/dsh-jailbreak-lite-release.zip) |
+| 使用教程 | [TUTORIAL.md](https://github.com/asd545889965/dsh-jailbreak-lite/blob/main/TUTORIAL.md) |
+| 源码 ZIP | [dsh-jailbreak-lite-main.zip](https://github.com/asd545889965/dsh-jailbreak-lite/archive/refs/heads/main.zip) |
+| Release 页面 | [github.com/asd545889965/dsh-jailbreak-lite/releases](https://github.com/asd545889965/dsh-jailbreak-lite/releases) |
+
+也可以打开仓库首页，点绿色 `Code` 按钮 → `Download ZIP` 下载源码，或点右侧 `Releases` → `v1.0.0` → `Assets` 下载安装包。安装包和使用教程都是公开的，不需要登录 GitHub。
+
 ### 前置条件（就一个）
 
 对方电脑装了 **DeepSeek Harness**（桌面端或 CLI）。Node.js 不用单独装：`一键安装.bat` 会自动找 DSH 自带的 node；找不到时再使用 PATH 里的 Node.js 18+。

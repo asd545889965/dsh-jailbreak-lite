@@ -4,6 +4,17 @@
 
 完整更新说明、安装步骤和自检工具用法见 **[TUTORIAL.md](./TUTORIAL.md)**。
 
+## 立即下载
+
+| 下载项 | 链接 | 说明 |
+|---|---|---|
+| **安装包（推荐）** | **[dsh-jailbreak-lite-release.zip](https://github.com/asd545889965/dsh-jailbreak-lite/releases/latest/download/dsh-jailbreak-lite-release.zip)** | 解压后双击 `一键安装.bat` |
+| 使用教程 | [TUTORIAL.md](https://github.com/asd545889965/dsh-jailbreak-lite/blob/main/TUTORIAL.md) | 安装、自检、卸载、常见问题 |
+| 源码 ZIP | [dsh-jailbreak-lite-main.zip](https://github.com/asd545889965/dsh-jailbreak-lite/archive/refs/heads/main.zip) | 直接下载源码，不需要 git |
+| Release 页面 | [查看全部版本](https://github.com/asd545889965/dsh-jailbreak-lite/releases) | 版本说明与安装包校验值 |
+
+以上链接均为公开直链，未登录 GitHub 也可以下载。
+
 ## 能干什么 / 不能干什么
 
 - ✅ 注入三段载荷：执行契约（首行锚点 + 成品定义 + 请求路由 + 占位符）
