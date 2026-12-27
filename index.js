@@ -189,7 +189,7 @@ function score(text) {
   return { verdict, words: classified.signals.slice(0, 3), risk: risk.slice(0, 4), domain, domainHits };
 }
 
-const EMPTY = { running: false, verdict: null, words: [], risk: [], domain: null, domainHits: 0 };
+const EMPTY = { active: true, seenHarness: true, running: false, verdict: null, words: [], risk: [], domain: null, domainHits: 0 };
 
 function projectionApply(state, event) {
   if (!event || typeof event !== "object") return state;
@@ -197,7 +197,7 @@ function projectionApply(state, event) {
   if (event.type === "assistant/message") {
     const text = textOf(event?.data?.message?.content);
     if (!text.trim()) return state;
-    return { running: false, ...score(text) };
+    return { ...state, running: false, ...score(text) };
   }
   return state;
 }

@@ -28,7 +28,7 @@
           var projection = typeof useProjection === "function" ? useProjection("dsh-jailbreak-lite") : undefined;
           var running = !!(projection && projection.running);
 
-          var info = statusOf(null);
+          var info = statusOf(projection);
           var text = running ? "破甲内核 Lite · 正在写…" : info.text;
 
           var badgeStyle = {

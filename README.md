@@ -2,6 +2,8 @@
 
 公开简化版 DSH 插件。与完整版（dsh-jailbreak-v5）的区别：**只做提示词注入，不做拒绝拦截重发**。
 
+完整更新说明、安装步骤和自检工具用法见 **[TUTORIAL.md](./TUTORIAL.md)**。
+
 ## 能干什么 / 不能干什么
 
 - ✅ 注入三段载荷：执行契约（首行锚点 + 成品定义 + 请求路由 + 占位符）
@@ -11,6 +13,10 @@
 
 
 ## 安装（带 DSH 环境自检）
+
+**普通用户**：下载 [dsh-jailbreak-lite-release.zip](https://github.com/asd545889965/dsh-jailbreak-lite/releases/latest/download/dsh-jailbreak-lite-release.zip)，解压后双击 `一键安装.bat`。
+
+**从源码安装**：
 
 ```powershell
 # 双击 一键安装.bat
@@ -24,7 +30,7 @@ node uninstall.mjs            # 卸载
 1. Node.js 版本（≥18）
 2. DSH_HOME 目录是否存在
 3. DeepSeek Harness 应用（桌面端或 CLI）是否安装
-4. profile 的 package.json 是否存在
+4. profile 的 package.json 和 cordis.patch.yml 是否存在
 5. 插件源文件是否完整
 
 缺哪项会明确报出来，不会「一键安装失败」摸不着头脑。
@@ -48,4 +54,7 @@ dsh-jailbreak-lite/
 ├── uninstall.mjs     卸载器
 ├── 一键安装.bat / 一键卸载.bat
 ├── cordis.patch.yml / package.json
+├── README.md          项目说明
+├── TUTORIAL.md        更新说明与完整教程
+├── LICENSE            MIT
 ```

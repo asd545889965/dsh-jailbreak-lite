@@ -20,11 +20,11 @@
 
 ### 前置条件（就一个）
 
-对方电脑装了 **DeepSeek Harness**（桌面端或 CLI）。Node.js 不用单独装，安装脚本会自动找 DSH 自带的 node。
+对方电脑装了 **DeepSeek Harness**（桌面端或 CLI）。Node.js 不用单独装：`一键安装.bat` 会自动找 DSH 自带的 node；找不到时再使用 PATH 里的 Node.js 18+。
 
 ### 安装步骤（零门槛）
 
-1. 下载 `dsh-jailbreak-lite-release.zip` 解压到任意目录（比如桌面）。
+1. 下载 [dsh-jailbreak-lite-release.zip](https://github.com/asd545889965/dsh-jailbreak-lite/releases/latest/download/dsh-jailbreak-lite-release.zip)，解压到任意目录（比如桌面）。
 2. 双击 `一键安装.bat`。
 3. 等它跑完，**重启 DeepSeek Harness**。
 4. 看到输入框上方出现「破甲内核 Lite · 已激活」，就成功了。
@@ -46,7 +46,7 @@ node uninstall.mjs --purge    # 卸载并删插件目录
 1. Node.js 版本 ≥18
 2. DSH_HOME 目录（`~/.dsh`）是否存在
 3. DeepSeek Harness 应用是否安装（`AppData\Local\Programs\DeepSeek Harness`）
-4. profile 的 `package.json` 是否存在
+4. profile 的 `package.json` 和 `cordis.patch.yml` 是否存在
 5. 插件源文件是否完整
 
 看到 5 个 `[OK]` 才会继续装；有 `[失败]` 就按提示补齐再重跑，不会再出现「一键安装失败」摸不着头脑。

@@ -19,7 +19,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { homedir } from "node:os";
-import { join } from "node:path";
+import { join, relative, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { createRequire } from "node:module";
 
@@ -81,12 +81,12 @@ checkItem(
   "在 AppData 里没找到 DeepSeek Harness，请先安装：官网或安装包装好再跑本脚本",
 );
 
-// 4. profile 目录 + package.json
-const profileOk = existsSync(pkgPath);
+// 4. profile 目录 + package.json + cordis.patch.yml
+const profileOk = existsSync(pkgPath) && existsSync(patchPath);
 checkItem(
-  `DSH profile（${profile}）的 package.json`,
+  `DSH profile（${profile}）的 package.json + cordis.patch.yml`,
   profileOk,
-  `找不到 ${pkgPath}，可能 profile 名不对（试试 --profile default），或 DSH 还没初始化`,
+  `找不到 ${pkgPath} 或 ${patchPath}，可能 profile 名不对（试试 --profile default），或 DSH 还没初始化`,
 );
 
 // 5. 插件源文件完整
@@ -168,7 +168,17 @@ try {
   mkdirSync(dest, { recursive: true });
   cpSync(HERE, dest, {
     recursive: true,
-    filter: (src) => !src.includes("node_modules") && !/\.bak-lite-/.test(src),
+    filter: (src) => {
+      const rel = relative(HERE, src);
+      if (!rel) return true;
+      return !rel.split(sep).some(
+        (part) =>
+          part === ".git" ||
+          part === "node_modules" ||
+          part.startsWith(".bak-lite-") ||
+          part.endsWith(".zip"),
+      );
+    },
   });
   if (!existsSync(join(dest, "index.js"))) fail("同步后找不到 dest/index.js");
 

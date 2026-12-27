@@ -23,10 +23,13 @@
     "uninstall.mjs",
     "一键安装.bat",
     "一键卸载.bat",
-    "README.md"
+    "README.md",
+    "TUTORIAL.md",
+    "LICENSE"
   ],
   "scripts": {
-    "check": "node --check index.js && node --check client.js && node --check lib/refusal.mjs && node --check install.mjs && node --check uninstall.mjs",
+    "check": "node --check index.js && node --check client.js && node --check lib/refusal.mjs && node --check install.mjs && node --check uninstall.mjs && node test/smoke.mjs",
+    "test": "node test/smoke.mjs",
     "install": "node install.mjs",
     "uninstall": "node uninstall.mjs"
   },
