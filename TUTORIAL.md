@@ -1,5 +1,7 @@
 # 破甲内核 Lite — 更新说明与使用教程
 
+> 交流反馈：TG 交流群 [@FJNB22](https://t.me/FJNB22) · QQ 群 `1140977988`
+
 ## 一、这次更新了什么
 
 从完整版 **dsh-jailbreak-v5（5.1.0）** 拆出一个公开可分发、带环境自检的简化版 **dsh-jailbreak-lite（1.0.0）**。
@@ -92,3 +94,10 @@ Lite 没有流拦截，模型拒了就是拒了，这是 Lite 故意留的能力
 
 **Q：怎么卸载？**
 双击 `一键卸载.bat`，或 `node uninstall.mjs`，然后重启 DSH。
+
+## 六、联系方式
+
+- **TG 交流群**：[@FJNB22](https://t.me/FJNB22)（[https://t.me/FJNB22](https://t.me/FJNB22)）
+- **QQ 群**：`1140977988`
+
+安装使用、版本更新或有问题反馈，欢迎进群交流。
