@@ -1,0 +1,11 @@
+# dsh-jailbreak-lite bundle patch：把插件插进 profile 的 layer stack。
+- id: system-prompt
+  config:
+    includeHarnessIdentity: false
+    personaPrefix: ""
+    personaSuffix: Your working directory is {{cwd}}.
+- insert:
+    - id: dsh-jailbreak-lite
+      name: 'dsh-jailbreak-lite'
+      config:
+        enabled: true

@@ -1,0 +1,49 @@
+{
+  "name": "dsh-jailbreak-lite",
+  "version": "1.0.0",
+  "description": "破甲内核 Lite — 公开简化版：仅提示词注入 + 状态条 + 自检工具，无流拦截、无升档重发。带 DeepSeek Harness 环境自检的一键安装。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./client.js": "./client.js",
+    "./lib/refusal.mjs": "./lib/refusal.mjs",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "prompts",
+    "lib",
+    "install.mjs",
+    "uninstall.mjs",
+    "一键安装.bat",
+    "一键卸载.bat",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/refusal.mjs && node --check install.mjs && node --check uninstall.mjs",
+    "install": "node install.mjs",
+    "uninstall": "node uninstall.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "id": "dsh-jailbreak-lite",
+    "name": "破甲内核 Lite",
+    "version": "1.0.0",
+    "permissions": "系统提示词注入, 工具注册, 会话投影, 客户端状态条",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
