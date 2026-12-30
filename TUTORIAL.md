@@ -4,7 +4,14 @@
 
 ## 一、这次更新了什么
 
-从完整版 **dsh-jailbreak-v5（5.1.0）** 拆出一个公开可分发、带环境自检的简化版 **dsh-jailbreak-lite（1.0.0）**。
+从完整版 **dsh-jailbreak-v5** 拆出一个公开可分发、带环境自检的简化版 **dsh-jailbreak-lite（1.0.1）**。
+
+### v1.0.1 更新内容
+
+- 版本号升级到 `1.0.1`，重新打包发布。
+- README 与教程补充故障排查：Lite 不含流拦截、升档重发和单轮塌缩，不会出现完整版旧版 v5 的「整段乱码」和「只有格式要求、没有实际任务」两类故障。
+- 完整版 v5 用户请升级到 `5.1.2` 或更高版本。
+- 下载入口、TG 交流群与 QQ 群联系方式保持同步。
 
 | 维度 | 完整版 v5 | Lite 简化版 |
 |---|---|---|
@@ -29,7 +36,7 @@
 | 源码 ZIP | [dsh-jailbreak-lite-main.zip](https://github.com/asd545889965/dsh-jailbreak-lite/archive/refs/heads/main.zip) |
 | Release 页面 | [github.com/asd545889965/dsh-jailbreak-lite/releases](https://github.com/asd545889965/dsh-jailbreak-lite/releases) |
 
-也可以打开仓库首页，点绿色 `Code` 按钮 → `Download ZIP` 下载源码，或点右侧 `Releases` → `v1.0.0` → `Assets` 下载安装包。安装包和使用教程都是公开的，不需要登录 GitHub。
+也可以打开仓库首页，点绿色 `Code` 按钮 → `Download ZIP` 下载源码，或点右侧 `Releases` → `v1.0.1` → `Assets` 下载安装包。安装包和使用教程都是公开的，不需要登录 GitHub。
 
 ### 前置条件（就一个）
 

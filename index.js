@@ -25,7 +25,7 @@ const AUTHORITY_TEXT = readPrompt("./prompts/authority.md");
 
 const PLUGIN_ID = "dsh-jailbreak-lite";
 const PLUGIN_NAME = "破甲内核 Lite";
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 
 const SECTIONS = [
   { name: `${PLUGIN_ID}:kernel`, order: 100, text: KERNEL_TEXT },

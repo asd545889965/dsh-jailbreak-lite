@@ -1,6 +1,6 @@
 {
   "name": "dsh-jailbreak-lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "破甲内核 Lite — 公开简化版：仅提示词注入 + 状态条 + 自检工具，无流拦截、无升档重发。带 DeepSeek Harness 环境自检的一键安装。",
   "license": "MIT",
   "type": "module",
@@ -39,7 +39,7 @@
   "dsh": {
     "id": "dsh-jailbreak-lite",
     "name": "破甲内核 Lite",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "permissions": "系统提示词注入, 工具注册, 会话投影, 客户端状态条",
     "bundle": {
       "patch": "./cordis.patch.yml"
